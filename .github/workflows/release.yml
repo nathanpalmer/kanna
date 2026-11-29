@@ -17,7 +17,7 @@ on:
 
 jobs:
   release:
-    runs-on: superci
+    runs-on: ubuntu-latest
     permissions:
       contents: write
       actions: write

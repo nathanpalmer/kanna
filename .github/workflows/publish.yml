@@ -14,7 +14,7 @@ on:
 
 jobs:
   publish:
-    runs-on: superci
+    runs-on: ubuntu-latest
     permissions:
       contents: write
       id-token: write
